@@ -1,0 +1,433 @@
+{
+  "nodes": {
+    "start": {
+      "id": "start",
+      "message": "👋 Hey! Welcome to Orus Studio.\nWe build digital products that are designed to grow and not just go live.\nWhat brings you here today?",
+      "options": [
+        { "id": "opt_build", "label": "I want to build a product / app", "next": "path_a0" },
+        { "id": "opt_revamp", "label": "I want to revamp / improve something existing", "next": "path_b0" },
+        { "id": "opt_strategy", "label": "I want help with strategy or growth", "next": "path_c0" },
+        { "id": "opt_about", "label": "I just want to know what you do", "next": "path_d0" },
+        { "id": "opt_faq", "label": "Other Questions", "next": "faq_menu" }
+      ],
+      "metadata": { "path": "root", "trust_signal_eligible": false }
+    },
+
+    "path_a0": {
+      "id": "path_a0",
+      "message": "Great. Building the right way from day one saves a lot of pain later.\nTell me, what stage are you at?",
+      "options": [
+        { "id": "opt_a1", "label": "Just an idea - need to validate", "next": "path_a1" },
+        { "id": "opt_a2", "label": "I have a concept - need a team to build it", "next": "path_a2" },
+        { "id": "opt_a3", "label": "Ready to build - looking for the right partner", "next": "path_a3" }
+      ],
+      "metadata": { "path": "A", "service": "product_build" }
+    },
+
+    "path_a1": {
+      "id": "path_a1",
+      "message": "Smart move to validate before you build.\n\nWe offer Product Discovery & Strategy sessions where we map your idea → market fit → MVP scope — before a single line of code.\n\nWant to see how that works?",
+      "options": [],
+      "ctas": [
+        { "id": "cta_a1_strategy", "label": "Explore Product Strategy", "link": "/services/product-strategy" },
+        { "id": "cta_a1_call", "label": "Book a Free Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A1", "service": "product_strategy", "high_intent": true }
+    },
+
+    "path_a2": {
+      "id": "path_a2",
+      "message": "Perfect, this is exactly where we do our best work.\n\nWe take your concept and build it for scale from day one, so you're not rebuilding in 18 months.\n\nWhat kind of product are you thinking?",
+      "options": [
+        { "id": "opt_a2_mobile", "label": "Mobile App (iOS / Android)", "next": "path_a2_1" },
+        { "id": "opt_a2_web", "label": "Web App / SaaS Platform", "next": "path_a2_2" },
+        { "id": "opt_a2_ecom", "label": "E-commerce / Marketplace", "next": "path_a2_3" },
+        { "id": "opt_a2_ai", "label": "AI-powered product", "next": "path_a2_4" },
+        { "id": "opt_a2_notsure", "label": "Not sure yet", "next": "path_a2_5" }
+      ],
+      "metadata": { "path": "A2", "service": "product_build" }
+    },
+
+    "path_a2_1": {
+      "id": "path_a2_1",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_mobile", "label": "Mobile App Development", "link": "/services/mobile-app-development" },
+        { "id": "cta_mobile_call", "label": "Book a Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A2.1", "service": "mobile_app" }
+    },
+
+    "path_a2_2": {
+      "id": "path_a2_2",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_web", "label": "Web App / SaaS Development", "link": "/services/web-app-development" },
+        { "id": "cta_web_call", "label": "Book a Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A2.2", "service": "web_saas" }
+    },
+
+    "path_a2_3": {
+      "id": "path_a2_3",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_ecom", "label": "E-commerce Development", "link": "/services/ecommerce-development" },
+        { "id": "cta_ecom_call", "label": "Book a Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A2.3", "service": "ecommerce" }
+    },
+
+    "path_a2_4": {
+      "id": "path_a2_4",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_ai", "label": "AI Product Development", "link": "/services/ai-product-development" },
+        { "id": "cta_ai_call", "label": "Book a Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A2.4", "service": "ai_product" }
+    },
+
+    "path_a2_5": {
+      "id": "path_a2_5",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_discovery", "label": "Book a Discovery Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A2.5", "service": "discovery" }
+    },
+
+    "path_a3": {
+      "id": "path_a3",
+      "message": "Let's get into it then.\n\nTo make sure we're the right fit, what's your timeline and rough budget range?",
+      "options": [
+        { "id": "opt_a3_asap", "label": "ASAP — within 1 month", "next": "path_a3_close" },
+        { "id": "opt_a3_1to3", "label": "1–3 months", "next": "path_a3_close" },
+        { "id": "opt_a3_3to6", "label": "3–6 months", "next": "path_a3_close" },
+        { "id": "opt_a3_figuring", "label": "Still figuring that out", "next": "path_a3_close" }
+      ],
+      "metadata": { "path": "A3", "service": "product_build" }
+    },
+
+    "path_a3_close": {
+      "id": "path_a3_close",
+      "message": "Got it. The best next step is a focused 30-min call where we scope your project and give you a realistic plan.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_scope_call", "label": "📅 Schedule Your Free Scoping Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "A3_close", "high_intent": true }
+    },
+
+    "path_b0": {
+      "id": "path_b0",
+      "message": "Got it, existing product, new problems (or new goals).\n\nWhat's the situation?",
+      "options": [
+        { "id": "opt_b1", "label": "It's slow / buggy / breaking", "next": "path_b1" },
+        { "id": "opt_b2", "label": "The design feels outdated", "next": "path_b2" },
+        { "id": "opt_b3", "label": "It's not converting / growing", "next": "path_b3" },
+        { "id": "opt_b4", "label": "We need new features built", "next": "path_b4" },
+        { "id": "opt_b5", "label": "Users are dropping off and we don't know why", "next": "path_b5" }
+      ],
+      "metadata": { "path": "B", "service": "revamp" }
+    },
+
+    "path_b1": {
+      "id": "path_b1",
+      "message": "Performance issues are silent revenue killers.\n\nWe do full technical audits and rebuilds that fix the foundation without breaking everything on top.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_b1_dev", "label": "See Development Services", "link": "/services/web-app-development" },
+        { "id": "cta_b1_talk", "label": "Talk to Team", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "B1", "service": "technical_audit" }
+    },
+
+    "path_b2": {
+      "id": "path_b2",
+      "message": "Design isn't just aesthetics — it's trust and conversion.\n\nWe redesign products with a \"design-for-outcome\" lens: every screen is built to move users forward.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_b2_design", "label": "Explore UI/UX Design", "link": "/services/ui-ux-design" },
+        { "id": "cta_b2_review", "label": "Get Free Design Review", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "B2", "service": "ui_ux_design" }
+    },
+
+    "path_b3": {
+      "id": "path_b3",
+      "message": "This is usually a strategy + funnel problem more than a pure tech problem.\n\nWe combine product thinking + growth strategy to fix what's actually causing the drop-off.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_b3_growth", "label": "See Growth Strategy", "link": "/services/growth-strategy" },
+        { "id": "cta_b3_audit", "label": "Book Growth Audit Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "B3", "service": "growth_strategy" }
+    },
+
+    "path_b4": {
+      "id": "path_b4",
+      "message": "We scope, build, and ship — clean, tested, scalable.\n\nTell us what you need and we'll give you a realistic timeline and cost.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_b4_dev", "label": "Product Development", "link": "/services/web-app-development" },
+        { "id": "cta_b4_req", "label": "Send Us Your Requirements", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "B4", "service": "feature_development" }
+    },
+
+    "path_b5": {
+      "id": "path_b5",
+      "message": "Drop-off is always telling you something. The question is what?\n\nWe run UX audits + analytics deep-dives to find the exact friction points and fix them.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_b5_ux", "label": "UX Audit & Optimization", "link": "/services/ui-ux-design" },
+        { "id": "cta_b5_call", "label": "Book a Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "B5", "service": "ux_audit" }
+    },
+
+    "path_c0": {
+      "id": "path_c0",
+      "message": "This is the work that changes trajectories — not just outputs.\n\nWhat's the challenge you're trying to solve?",
+      "options": [
+        { "id": "opt_c1", "label": "I don't know where to take my product next", "next": "path_c1" },
+        { "id": "opt_c2", "label": "I need more users / customers", "next": "path_c2" },
+        { "id": "opt_c3", "label": "I need a tech + strategy partner long-term", "next": "path_c3" }
+      ],
+      "metadata": { "path": "C", "service": "strategy" }
+    },
+
+    "path_c1": {
+      "id": "path_c1",
+      "message": "Clarity before motion.\n\nOur Product Strategy sessions help founders make high-confidence decisions on what to build next and why.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_c1_strategy", "label": "Product Strategy", "link": "/services/product-strategy" },
+        { "id": "cta_c1_session", "label": "Book Strategy Session", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "C1", "service": "product_strategy" }
+    },
+
+    "path_c2": {
+      "id": "path_c2",
+      "message": "Growth isn't a campaign — it's a system.\n\nWe build acquisition funnels, optimize conversion, and set up growth loops that compound over time.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_c2_growth", "label": "Growth Strategy", "link": "/services/growth-strategy" },
+        { "id": "cta_c2_talk", "label": "Let's Talk Growth", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "C2", "service": "growth_strategy" }
+    },
+
+    "path_c3": {
+      "id": "path_c3",
+      "message": "That's exactly what Orus Studio is built for.\n\nWe work with founders as an embedded growth partner — not a vendor, not a freelancer.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_c3_how", "label": "How We Work", "link": "/how-we-work" },
+        { "id": "cta_c3_partner", "label": "Explore Partnership", "link": "/contact", "trigger_lead": true }
+      ],
+      "metadata": { "path": "C3", "service": "long_term_partnership" }
+    },
+
+    "path_d0": {
+      "id": "path_d0",
+      "message": "",
+      "options": [
+        { "id": "opt_d_services", "label": "See our services", "next": "path_d_services" },
+        { "id": "opt_d_work", "label": "See our work / case studies", "next": "path_d_work" },
+        { "id": "opt_d_talk", "label": "Talk to someone", "next": "lead_capture" }
+      ],
+      "metadata": { "path": "D" }
+    },
+
+    "path_d_services": {
+      "id": "path_d_services",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_d_services", "label": "Explore All Services", "link": "/services" }
+      ],
+      "metadata": { "path": "D_services" }
+    },
+
+    "path_d_work": {
+      "id": "path_d_work",
+      "message": "",
+      "options": [],
+      "ctas": [
+        { "id": "cta_d_work", "label": "View Case Studies", "link": "/case-studies" }
+      ],
+      "metadata": { "path": "D_work" }
+    },
+
+    "faq_menu": {
+      "id": "faq_menu",
+      "message": "",
+      "options": [
+        { "id": "faq_1", "label": "How long does a project take?", "next": "faq_node_1" },
+        { "id": "faq_2", "label": "What does it cost?", "next": "faq_node_2" },
+        { "id": "faq_3", "label": "Do you work with startups?", "next": "faq_node_3" },
+        { "id": "faq_4", "label": "Do you work with established businesses?", "next": "faq_node_4" },
+        { "id": "faq_5", "label": "Are you a design or dev agency?", "next": "faq_node_5" },
+        { "id": "faq_6", "label": "Do you work with non-tech founders?", "next": "faq_node_6" },
+        { "id": "faq_7", "label": "Where are you based?", "next": "faq_node_7" },
+        { "id": "faq_8", "label": "Can I see your past work?", "next": "faq_node_8" },
+        { "id": "faq_9", "label": "Do you offer maintenance after launch?", "next": "faq_node_9" }
+      ],
+      "metadata": { "path": "FAQ" }
+    },
+
+    "faq_node_1": {
+      "id": "faq_node_1",
+      "message": "Depends on scope — we'll give you a realistic timeline in the first call.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq1", "label": "Book a Call", "link": "/contact", "trigger_lead": true }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_1" }
+    },
+
+    "faq_node_2": {
+      "id": "faq_node_2",
+      "message": "Projects are scoped individually. We work with serious budgets — not the cheapest option.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq2", "label": "Discuss Your Project", "link": "/contact", "trigger_lead": true }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_2" }
+    },
+
+    "faq_node_3": {
+      "id": "faq_node_3",
+      "message": "Yes, especially post-idea, pre-scale stage.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq3", "label": "Product Strategy for Startups", "link": "/services/product-strategy" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_3" }
+    },
+
+    "faq_node_4": {
+      "id": "faq_node_4",
+      "message": "Yes, revamps, new products, long-term partnerships.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq4", "label": "See All Services", "link": "/services" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_4" }
+    },
+
+    "faq_node_5": {
+      "id": "faq_node_5",
+      "message": "Neither! We're a product studio. Design + Dev + Strategy, together.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq5", "label": "About Orus Studio", "link": "/about" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_5" }
+    },
+
+    "faq_node_6": {
+      "id": "faq_node_6",
+      "message": "Yes, that's a strength, not a problem.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq6", "label": "Let's Talk", "link": "/contact", "trigger_lead": true }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_6" }
+    },
+
+    "faq_node_7": {
+      "id": "faq_node_7",
+      "message": "India-based, working with clients across Tier 1 cities and globally.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq7", "label": "About Us", "link": "/about" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_7" }
+    },
+
+    "faq_node_8": {
+      "id": "faq_node_8",
+      "message": "Yes, here's our case studies.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq8", "label": "View Case Studies", "link": "/case-studies" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_8" }
+    },
+
+    "faq_node_9": {
+      "id": "faq_node_9",
+      "message": "Yes, we offer ongoing support and growth partnerships.",
+      "options": [],
+      "ctas": [
+        { "id": "cta_faq9", "label": "See All Services", "link": "/services" }
+      ],
+      "followup_options": [
+        { "id": "faq_back", "label": "Ask another question", "next": "faq_menu" },
+        { "id": "faq_start", "label": "Back to start", "next": "start" }
+      ],
+      "metadata": { "path": "FAQ_9" }
+    },
+
+    "lead_capture": {
+      "id": "lead_capture",
+      "message": "Before I connect you with the team, quick question so they come prepared:\n\nWhat's your name and the best phone number to reach you?",
+      "options": [],
+      "show_lead_form": true,
+      "lead_form_fields": ["name", "phone", "description"],
+      "metadata": { "path": "lead_capture", "high_intent": true }
+    },
+
+    "lead_submitted": {
+      "id": "lead_submitted",
+      "message": "✅ Done, {name}!\n\nThe Orus Studio team will reach out within 24 hours.\n\nIn the meantime — here's something worth reading:",
+      "options": [],
+      "ctas": [
+        { "id": "cta_ls_how", "label": "👉 How We Approach Product Builds", "link": "/how-we-work" },
+        { "id": "cta_ls_work", "label": "👉 Recent Work", "link": "/case-studies" }
+      ],
+      "metadata": { "path": "lead_submitted", "terminal": true }
+    }
+  }
+}

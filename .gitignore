@@ -1,0 +1,75 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Distribution / packaging ───────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# ── Environment variables ──────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+# keep .env.example — it's safe to commit
+
+# ── Database ───────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+orus_chatbot.db
+
+# ── Alembic ────────────────────────────────────────────────────────────────────
+# Keep migrations/versions/ tracked — they are part of your codebase
+# Only ignore local throwaway files
+migrations/env.pyc
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+pytest.ini.bak
+
+# ── Type checking ─────────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyright/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── uvicorn / gunicorn ────────────────────────────────────────────────────────
+gunicorn.pid
+uvicorn.pid
+
+# ── Static / uploads (if added later) ────────────────────────────────────────
+uploads/
+static/collected/

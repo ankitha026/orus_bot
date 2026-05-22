@@ -1,0 +1,29 @@
+{
+  "trust_signals": [
+    {
+      "id": "ts_1",
+      "message": "Trusted by founders in Mumbai, Delhi, Pune and beyond.",
+      "trigger_after_exchanges": 2,
+      "applicable_paths": ["A", "B", "C"]
+    },
+    {
+      "id": "ts_2",
+      "message": "No spam. No generic follow-up. A real conversation with our team.",
+      "trigger_after_exchanges": 3,
+      "applicable_paths": ["lead_capture"]
+    }
+  ],
+  "inactivity_prompts": [
+    "Not sure which fits? Tell us your idea in one line and we'll guide you."
+  ],
+  "service_context_prompts": {
+    "ai_product": "Looking at AI Products? Want to see how this worked for a similar project?",
+    "mobile_app": "Exploring Mobile App Development? Want us to show you how this worked for a similar project?",
+    "web_saas": "Checking out our SaaS capabilities? Want us to show you how this worked for a similar project?",
+    "ecommerce": "Looking at E-commerce solutions? Want us to show you how this worked for a similar project?",
+    "ui_ux_design": "Interested in UI/UX Design? Want us to show you how this worked for a similar project?",
+    "growth_strategy": "Exploring Growth Strategy? Want us to show you how this worked for a similar project?",
+    "product_strategy": "Looking at Product Strategy? Want us to show you how this worked for a similar project?"
+  },
+  "inactivity_timeout_seconds": 30
+}
